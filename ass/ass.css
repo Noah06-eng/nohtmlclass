@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header{
+    position: relative;
+}
+
+header img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.header-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: rgba(0, 0, 0, 0.5);
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 1.5rem 3rem;
+
+    text-align: center;
+    color: white;
+    font-style: italic;
+}
+
+header h1{
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+header p{
+    font-size: 1.25rem;
+}
+
+h6{
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+    text-align: center;
+    font-style: italic;
+}
+
+
+.middle{
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem 1rem;
+
+}
+
+
+
+
+
+.middle-text{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 1.5rem;
+    max-width: 100%;
+    font-style: italic;
+    transition: background-color 0.3s ease;
+}
+.middle-text:hover{
+    background-color: #ccc;
+
+}
+
+.middle-text img{
+    width: 200px;
+    height: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    
+    display: block;
+}
+
+.middle-text p{
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.middle-text span{
+    font-weight: bold;
+    font-style: normal;
+}
+
+blockquote {
+    border-left: 4px solid #222;
+    padding-left: 1.5rem;
+    font-style: italic;
+    justify-content: center;
+    font: 2rem;
+    display: flex;
+    position: relative;
+}
+
+blockquote::before {
+    content: "\201C";
+    font-size: 3rem;
+    color: #ccc;
+    position: absolute;
+    
+    left: 20rem;
+    top: -1rem;
+}
+footer{
+    background-color: black;
+    color: white;
+    padding: 30px 30px;
+    margin-top:50px;
+    display: flex;
+    justify-content: center;
+}

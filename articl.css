@@ -1,0 +1,15 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'lucida sans', Arial, sans-serif;
+    color: #333;
+    margin: 1.5px;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+}
+article{
+    width: 65ch;
+    margin: 0 auto;
+}
